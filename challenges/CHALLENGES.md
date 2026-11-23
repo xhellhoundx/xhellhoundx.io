@@ -22,8 +22,11 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Billing](./TryHackMe/Billing-video/BILLING.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Cat Pictures 2](./TryHackMe/CatPictures2-video/CATPICTURES2.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Cheese CTF](./TryHackMe/CheeseCTF-video/CHEESE.md) | Fácil | Video [Reporte] |
+| TryHackMe | [Chill Hack](./TryHackMe/ChillHack-writeup/CHILLHACK.md) | Fácil | Writeup |
 | TryHackMe | [Chocolate Factory](./TryHackMe/ChocolateFactory-writeup/CHOCOLATE-FACTORY.md) | Fácil | Writeup |
+| TryHackMe | [IDE](./TryHackMe/IDE-writeup/IDE.md) | Fácil | Writeup |
 | TryHackMe | [Lookup](./TryHackMe/Lookup-writeup/LOOKUP.md) | Fácil | Writeup |
+| TryHackMe | [Mustacchio](./TryHackMe/Mustacchio-writeup/MUSTACCHIO.md) | Fácil | Writeup |
 | TryHackMe | [Opacity](./TryHackMe/Opacity-Writeup/OPACITY.md) | Fácil | Writeup |
 | TryHackMe | [Pickle Rick](./TryHackMe/PicleRick-video/PICKLERICK.md) | Fácil | Writeup |
 | TryHackMe | [Plotted-TMS](./TryHackMe/Plotted-TMS-writeup/PLOTTEDTMS.md) | Fácil | Writeup |
