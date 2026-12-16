@@ -17,6 +17,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | Plataforma | Reto | Dificultad | Método |
 |---|---|---|---|
 | TryHackMe | [All In One](./TryHackMe/AllInOne-writeup/ALLINONE.md) | Fácil | Writeup |
+| TryHackMe | [Archangel](./TryHackMe/Archangel-writeup/ARCHANGEL.md) | Fácil | Writeup |
 | TryHackMe | [B3drock](./TryHackMe/B3drock-writeup/BEDROCK.md) | Fácil | Writeup |
 | TryHackMe | [Basic Pentesting](./TryHackMe/BasicPentesting-video/BASICPENTESTING.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Billing](./TryHackMe/Billing-video/BILLING.md) | Fácil | Video [Reporte] |
@@ -24,6 +25,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Cheese CTF](./TryHackMe/CheeseCTF-video/CHEESE.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Chill Hack](./TryHackMe/ChillHack-writeup/CHILLHACK.md) | Fácil | Writeup |
 | TryHackMe | [Chocolate Factory](./TryHackMe/ChocolateFactory-writeup/CHOCOLATE-FACTORY.md) | Fácil | Writeup |
+| TryHackMe | [Cyborg](./TryHackMe/Cyborg-writeup/CYBORG.md) | Fácil | Writeup |
 | TryHackMe | [IDE](./TryHackMe/IDE-writeup/IDE.md) | Fácil | Writeup |
 | TryHackMe | [Lookup](./TryHackMe/Lookup-writeup/LOOKUP.md) | Fácil | Writeup |
 | TryHackMe | [Mustacchio](./TryHackMe/Mustacchio-writeup/MUSTACCHIO.md) | Fácil | Writeup |
@@ -34,6 +36,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Pyrat](./TryHackMe/Pyrat-video/PYRAT.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Red](./TryHackMe/Red-Writeup/RED.md) | Fácil | Writeup |
 | TryHackMe | [Silver Platter](./TryHackMe/SilverPlatter-video/SILVERPLATTER.md) | Fácil | Video [Reporte] |
+| TryHackMe | [Soupedecode 01](./TryHackMe/Soupdecode01-writeup/SOUPDECODE01.md) | Fácil | Writeup |
 | TryHackMe | [Team](./TryHackMe/Team-writeup/TEAM.md) | Fácil | Writeup |
 | TryHackMe | [Tech_Supp0rt: 1](./TryHackMe/TechSupport-writeup/TECHSUPPORT.md) | Fácil | Writeup |
 | TryHackMe | [UA High School](./TryHackMe/UAHighSchool-writeup/UAHIGHSCHOOL.md) | Fácil | Writeup |
