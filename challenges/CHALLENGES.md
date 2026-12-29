@@ -25,9 +25,15 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Cheese CTF](./TryHackMe/CheeseCTF-video/CHEESE.md) | Fácil | Video [Reporte] |
 | TryHackMe | [Chill Hack](./TryHackMe/ChillHack-writeup/CHILLHACK.md) | Fácil | Writeup |
 | TryHackMe | [Chocolate Factory](./TryHackMe/ChocolateFactory-writeup/CHOCOLATE-FACTORY.md) | Fácil | Writeup |
+| TryHackMe | [Creative](./TryHackMe/Creative-writeup/CREATIVE.md) | Fácil | Writeup |
+| TryHackMe | [CyberLens](./TryHackMe/CyberLens-writeup/CYBERLENS.md) | Fácil | Writeup |
 | TryHackMe | [Cyborg](./TryHackMe/Cyborg-writeup/CYBORG.md) | Fácil | Writeup |
+| TryHackMe | [Dreaming](./TryHackMe/Dreaming-writeup/DREAMING.md) | Fácil | Writeup |
+| TryHackMe | [Hijack](./TryHackMe/Hijack-writeup/HIJACK.md) | Fácil | Writeup |
 | TryHackMe | [IDE](./TryHackMe/IDE-writeup/IDE.md) | Fácil | Writeup |
+| TryHackMe | [Library](./TryHackMe/Library-writeup/LIBRARY.md) | Fácil | Writeup |
 | TryHackMe | [Lookup](./TryHackMe/Lookup-writeup/LOOKUP.md) | Fácil | Writeup |
+| TryHackMe | [mKingdom](./TryHackMe/mKingdom-writeup/MKINGDOM.md) | Fácil | Writeup |
 | TryHackMe | [Mustacchio](./TryHackMe/Mustacchio-writeup/MUSTACCHIO.md) | Fácil | Writeup |
 | TryHackMe | [Opacity](./TryHackMe/Opacity-Writeup/OPACITY.md) | Fácil | Writeup |
 | TryHackMe | [Pickle Rick](./TryHackMe/PicleRick-video/PICKLERICK.md) | Fácil | Writeup |

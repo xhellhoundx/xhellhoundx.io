@@ -1,0 +1,59 @@
+# Nmap 7.95 scan initiated Wed Dec 16 13:12:33 2026 as: nmap -p80,135,139,445,3389,5985,7680,47001,49664,49665,49666,49667,49668,49670,49671,61777 -sV -sC -oN openPorts.log 10.113.169.252
+Nmap scan report for cyberlens.thm (10.113.169.252)
+Host is up (0.078s latency).
+
+PORT      STATE SERVICE       VERSION
+80/tcp    open  http          Apache httpd 2.4.57 ((Win64))
+|_http-server-header: Apache/2.4.57 (Win64)
+|_http-title: CyberLens: Unveiling the Hidden Matrix
+| http-methods: 
+|_  Potentially risky methods: TRACE
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+| rdp-ntlm-info: 
+|   Target_Name: CYBERLENS
+|   NetBIOS_Domain_Name: CYBERLENS
+|   NetBIOS_Computer_Name: CYBERLENS
+|   DNS_Domain_Name: CyberLens
+|   DNS_Computer_Name: CyberLens
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-12-16T12:13:29+00:00
+|_ssl-date: 2026-12-16T12:13:37+00:00; -1s from scanner time.
+| ssl-cert: Subject: commonName=CyberLens
+| Not valid before: 2026-12-15T12:09:53
+|_Not valid after:  2027-06-16T12:09:53
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+7680/tcp  open  pando-pub?
+47001/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+49670/tcp open  msrpc         Microsoft Windows RPC
+49671/tcp open  msrpc         Microsoft Windows RPC
+61777/tcp open  http          Jetty 8.y.z-SNAPSHOT
+| http-methods: 
+|_  Potentially risky methods: PUT
+|_http-server-header: Jetty(8.y.z-SNAPSHOT)
+|_http-cors: HEAD GET
+|_http-title: Site doesn't have a title (text/plain).
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time: 
+|   date: 2026-12-16T12:13:30
+|_  start_date: N/A
+|_clock-skew: mean: -1s, deviation: 0s, median: -1s
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 16 13:13:38 2026 -- 1 IP address (1 host up) scanned in 64.64 seconds
