@@ -17,6 +17,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | Plataforma | Reto | Dificultad | Método |
 |---|---|---|---|
 | TryHackMe | [All In One](./TryHackMe/AllInOne-writeup/ALLINONE.md) | Fácil | Writeup |
+| TryHackMe | [Anonforce](./TryHackMe/Anonforce-writeup/ANONFORCE.md) | Fácil | Writeup |
 | TryHackMe | [Archangel](./TryHackMe/Archangel-writeup/ARCHANGEL.md) | Fácil | Writeup |
 | TryHackMe | [B3drock](./TryHackMe/B3drock-writeup/BEDROCK.md) | Fácil | Writeup |
 | TryHackMe | [Basic Pentesting](./TryHackMe/BasicPentesting-video/BASICPENTESTING.md) | Fácil | Video [Reporte] |
@@ -31,6 +32,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Dreaming](./TryHackMe/Dreaming-writeup/DREAMING.md) | Fácil | Writeup |
 | TryHackMe | [Hijack](./TryHackMe/Hijack-writeup/HIJACK.md) | Fácil | Writeup |
 | TryHackMe | [IDE](./TryHackMe/IDE-writeup/IDE.md) | Fácil | Writeup |
+| TryHackMe | [Ignite](./TryHackMe/Ignite-writeup/IGNITE.md) | Fácil | Writeup |
 | TryHackMe | [Library](./TryHackMe/Library-writeup/LIBRARY.md) | Fácil | Writeup |
 | TryHackMe | [Lookup](./TryHackMe/Lookup-writeup/LOOKUP.md) | Fácil | Writeup |
 | TryHackMe | [mKingdom](./TryHackMe/mKingdom-writeup/MKINGDOM.md) | Fácil | Writeup |
@@ -45,6 +47,7 @@ hellhound@system:~/articles$ scan ./ --fuzz-directory --show-all
 | TryHackMe | [Soupedecode 01](./TryHackMe/Soupdecode01-writeup/SOUPDECODE01.md) | Fácil | Writeup |
 | TryHackMe | [Team](./TryHackMe/Team-writeup/TEAM.md) | Fácil | Writeup |
 | TryHackMe | [Tech_Supp0rt: 1](./TryHackMe/TechSupport-writeup/TECHSUPPORT.md) | Fácil | Writeup |
+| TryHackMe | [Thompson](./TryHackMe/Thompson-writeup/THOMPSON.md) | Fácil | Writeup |
 | TryHackMe | [UA High School](./TryHackMe/UAHighSchool-writeup/UAHIGHSCHOOL.md) | Fácil | Writeup |
 | TryHackMe | [Valley](./TryHackMe/Valley-writeup/VALLEY.md) | Fácil | Writeup |
 | TryHackMe | [VulnNet: Internal](./TryHackMe/VulnNet:Internal-writeup/VULNNETINTERNAL.md) | Fácil | Writeup |
